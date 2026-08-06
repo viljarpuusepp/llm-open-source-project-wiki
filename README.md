@@ -1,0 +1,38 @@
+# LLM-ready open-source project wiki
+
+This is a Markdown-first knowledge base for choosing, comparing, and operating open-source software.
+
+It is designed for people and LLMs to read. The files are the source of truth; no database, embedding model, or RAG service is required.
+
+## Public-use disclaimer
+
+This wiki is a research aid, not security, legal, financial, or deployment advice. Project status, licensing, security, pricing, and compatibility can change; verify them from official sources before making a decision. Listings are not endorsements.
+
+## Reading order for Codex
+
+1. Read `open-source-project-atlas.md` to identify likely candidates.
+2. Read matching pages in `projects/` for details, trade-offs, and sources.
+3. Read related records in `decisions/` before changing an agreed direction.
+4. Research current facts only when this wiki is missing information or its review date is old.
+5. Record a reusable result in the appropriate page, with sources and a review date.
+
+## Structure
+
+- `open-source-project-atlas.md` — concise map of candidate software by problem.
+- `projects/` — one focused page for every atlas candidate, with a stable fact-sheet format.
+- `decisions/` — short records of decisions made, including context and trade-offs.
+- `templates/` — consistent formats for new research and decisions.
+
+## How to maintain it
+
+- Keep the atlas short; link out instead of putting all research into it.
+- Use stable headings from the template so people and LLMs can scan pages predictably.
+- Include official sources and `Last reviewed` dates.
+- Do not overwrite a decision silently: add a new decision record when circumstances change.
+- Review active choices every 3–6 months, and before deployment or a major upgrade.
+
+Use `prompts/wiki-update-sop.md` as the repeatable prompt and procedure when updating this wiki.
+
+## When to add RAG
+
+Do not add RAG for this small Markdown wiki. Consider it when you accumulate many long pages, PDFs, scans, meeting notes, or other sources that are difficult to navigate through ordinary file search. If that happens, keep this folder as the canonical content and index a copy with Open WebUI, AnythingLLM, WeKnora, or RAGFlow.
