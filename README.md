@@ -16,6 +16,14 @@ This wiki is a research aid, not security, legal, financial, or deployment advic
 4. Research current facts only when this wiki is missing information or its review date is old.
 5. Record a reusable result in the appropriate page, with sources and a review date.
 
+## How to use this wiki with Codex
+
+Describe the outcome you want, rather than asking Codex to design every component from scratch. For example:
+
+> Read `open-source-project-atlas.md`. I need a low-cost client portal for a community organisation. Find the best existing open-source foundations, read their linked project pages, then check current official sources. Recommend whether to adopt, configure, extend, integrate, or use each only as reference.
+
+Codex begins with the atlas, follows the links to the relevant fact sheets, and researches only the gaps or time-sensitive details. The result is a traceable shortlist of public-code foundations, trade-offs, and the smallest amount of new work needed to meet the specific need.
+
 ## Structure
 
 - `open-source-project-atlas.md` — concise map of candidate software by problem.
