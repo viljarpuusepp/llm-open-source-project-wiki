@@ -23,6 +23,17 @@ This wiki is a research aid, not security, legal, financial, or deployment advic
 - `decisions/` — short records of decisions made, including context and trade-offs.
 - `templates/` — consistent formats for new research and decisions.
 
+## Chosen architecture
+
+This wiki uses a **Markdown-first, direct-file architecture**:
+
+1. `open-source-project-atlas.md` is the discovery index.
+2. `projects/<project>.md` holds a small, structured fact sheet for each candidate.
+3. `decisions/` records conclusions that affect a real deployment or operating choice.
+4. An LLM reads the relevant files directly and uses normal file search. It should not infer that an unrecorded decision has been made.
+
+This keeps content portable, reviewable in Git, and useful in Obsidian as well as Codex. RAG is an optional read-only layer over these files, never their replacement.
+
 ## How to maintain it
 
 - Keep the atlas short; link out instead of putting all research into it.
