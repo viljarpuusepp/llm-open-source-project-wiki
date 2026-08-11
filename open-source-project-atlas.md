@@ -148,6 +148,18 @@ Obsidian is free to use and stores notes locally, but its application code is pr
 
 **Recommended use:** Keep this Markdown wiki as the editable source of truth. Use Open WebUI as an optional chat interface over it when the collection grows or when you want to ask questions across many pages and documents. Start in full-context or direct-file mode for small, precise Markdown pages; enable RAG only for a large or unstructured collection. WeKnora is the closest ready-made "LLM wiki" option, while RAGFlow is better suited to document-heavy research than to maintaining the atlas itself.
 
+## LLM agent skills and capability extensions
+
+| Project | What it is a starting point for | Repository / site |
+| --- | --- | --- |
+| [Open Agent Skills](projects/open-agent-skills.md) | An open `SKILL.md` format for portable, reusable AI-agent instructions, scripts, references, and assets | [Specification](https://openagentskills.dev/docs/specification) |
+| [skills](projects/skills-cli.md) | Open CLI for discovering, installing, updating, and sharing Agent Skills across Codex and other agents | [GitHub](https://github.com/vercel-labs/skills) |
+| [Vercel Agent Skills](projects/vercel-agent-skills.md) | Curated reusable skills for common product, frontend, and development workflows | [GitHub](https://github.com/vercel-labs/agent-skills) |
+| [MCP Servers](projects/mcp-servers.md) | Official Model Context Protocol server examples for giving agents scoped access to tools and data such as files, Git, GitHub, and databases | [GitHub](https://github.com/modelcontextprotocol/servers) |
+| [NVIDIA Agent Skills](projects/nvidia-agent-skills.md) | Verified skills for CUDA, RAG, optimization, simulation, and NVIDIA platform workflows | [GitHub](https://github.com/NVIDIA/skills) |
+
+**Recommended use:** Treat skills as reusable operational playbooks, not as trusted packages by default. Prefer a project-local installation, review `SKILL.md`, scripts, dependencies, network access, and permissions before use, and pin or record the source revision for production workflows. Start with a small, task-specific set; use MCP servers only with least-privilege credentials and narrowly scoped data access.
+
 ## Trading, markets, and portfolio tracking
 
 | Project | What it is a starting point for | Repository / site |
