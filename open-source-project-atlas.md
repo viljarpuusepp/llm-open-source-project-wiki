@@ -72,6 +72,16 @@ Suggested prompt:
 | [Documenso](projects/documenso.md) | Self-hosted e-signature workflows for proposals, agreements, and client forms | [GitHub](https://github.com/documenso/documenso) |
 | [Mautic](projects/mautic.md) | Marketing automation, email campaigns, lead nurturing, and audience segmentation | [GitHub](https://github.com/mautic/mautic) |
 
+## Windows desktop alternatives: PDF workflows
+
+| Windows workflow | Open-source starting point | Repository |
+| --- | --- | --- |
+| Replace Acrobat Reader for everyday reading | [SumatraPDF](projects/sumatrapdf.md) | [GitHub](https://github.com/sumatrapdfreader/sumatrapdf) |
+| Replace PDFCreator for profile-based virtual printing | [clawPDF](projects/clawpdf.md) | [GitHub](https://github.com/clawsoftware/clawPDF) |
+| Merge, split, or rearrange existing PDFs | [PDF Arranger](projects/pdf-arranger.md) | [GitHub](https://github.com/pdfarranger/pdfarranger) |
+
+**Recommended use:** Start with SumatraPDF for reading and PDF Arranger for page edits. For simple print jobs, [Microsoft Print to PDF](https://support.microsoft.com/en-us/outlook/mail/save-an-outlook-message-as-a-eml-file-a-pdf-file-or-as-a-draft) is built into Windows but is not open source. If you have the editable source document, prefer [LibreOffice's PDF export](https://help.libreoffice.org/latest/en-US/text/shared/01/ref_pdf_export.html) over printing when it preserves features you need. Trial clawPDF if you rely on profiles or automation. Before removing your existing software, test real files and workflows, especially forms, digital signatures, and accessibility.
+
 ## VPS deployment and AI-assisted operations
 
 | Project | What it is a starting point for | Repository / site |
@@ -131,10 +141,12 @@ Obsidian is free to use and stores notes locally, but its application code is pr
 | Project | What it is a starting point for | Repository / site |
 | --- | --- | --- |
 | [Metabase](projects/metabase.md) | Business intelligence and dashboards | [GitHub](https://github.com/metabase/metabase) |
+| [Quarto](projects/quarto.md) | Reproducible reports and presentations that render narrative, analysis code, and charts together | [GitHub](https://github.com/quarto-dev/quarto-cli) |
 | [Apache Superset](projects/apache-superset.md) | Exploratory analytics and dashboards | [GitHub](https://github.com/apache/superset) |
 | [Grafana](projects/grafana.md) | Metrics, operational dashboards, and alerting | [GitHub](https://github.com/grafana/grafana) |
 | [Dify](projects/dify.md) | AI application and workflow platform | [GitHub](https://github.com/langgenius/dify) |
 | [Flowise](projects/flowise.md) | Visual LLM and agent workflow builder | [GitHub](https://github.com/FlowiseAI/Flowise) |
+| [Kaval.AI](projects/kaval-ai.md) | Code-first, typed Python agent workflows, RAG, tool/MCP integrations, and run observability | [GitHub](https://github.com/Kaval-AI/kavalai) |
 | [Open WebUI](projects/open-webui.md) | Self-hosted interface for LLMs | [GitHub](https://github.com/open-webui/open-webui) |
 
 ## LLM knowledge bases and AI-assisted wikis
@@ -157,6 +169,10 @@ Obsidian is free to use and stores notes locally, but its application code is pr
 | [Vercel Agent Skills](projects/vercel-agent-skills.md) | Curated reusable skills for common product, frontend, and development workflows | [GitHub](https://github.com/vercel-labs/agent-skills) |
 | [MCP Servers](projects/mcp-servers.md) | Official Model Context Protocol server examples for giving agents scoped access to tools and data such as files, Git, GitHub, and databases | [GitHub](https://github.com/modelcontextprotocol/servers) |
 | [NVIDIA Agent Skills](projects/nvidia-agent-skills.md) | Verified skills for CUDA, RAG, optimization, simulation, and NVIDIA platform workflows | [GitHub](https://github.com/NVIDIA/skills) |
+| [BMad Method](projects/bmad-method.md) | Business-analysis and product workflows for discovery, briefs, and requirements | [GitHub](https://github.com/bmad-code-org/BMAD-METHOD) |
+| [GitHub Spec Kit](projects/spec-kit.md) | Feature specifications, acceptance criteria, implementation plans, and tasks | [GitHub](https://github.com/github/spec-kit) |
+
+**Business analysis:** Use BMad's analyst workflow for stakeholder discovery, problem framing, and requirements. For invoice intake or property-inspection workflows, capture the current process, exceptions, and who approves each step before writing the spec. Use Spec Kit for the implementation handoff. [IIBA's BABOK® Guide](https://www.iiba.org/career-resources/a-business-analysis-professionals-foundation-for-success/babok/) is a copyrighted reference, not an open-source skill. Link to it or consult an authorized copy; do not bundle its text or diagrams with a skill.
 
 **Recommended use:** Treat skills as reusable operational playbooks, not as trusted packages by default. Prefer a project-local installation, review `SKILL.md`, scripts, dependencies, network access, and permissions before use, and pin or record the source revision for production workflows. Start with a small, task-specific set; use MCP servers only with least-privilege credentials and narrowly scoped data access.
 
@@ -194,6 +210,8 @@ Obsidian is free to use and stores notes locally, but its application code is pr
 | [Restic](projects/restic.md) | Encrypted, deduplicated backups to local or cloud storage; especially practical for Windows and Docker data | [GitHub](https://github.com/restic/restic) |
 | [BorgBackup](projects/borgbackup.md) | Encrypted, compressed, deduplicated backups; especially strong for Linux and SSH-accessible backup servers | [GitHub](https://github.com/borgbackup/borg) |
 | [Uptime Kuma](projects/uptime-kuma.md) | Self-hosted service, endpoint, certificate, and Docker-container monitoring with notifications | [GitHub](https://github.com/louislam/uptime-kuma) |
+
+**Recommended use:** For Docker workloads, evaluate Restic for off-server backups of application data and database-consistent dumps. Protect backup credentials separately and test a full restore; see the [Restic page](projects/restic.md) for the operational checklist.
 
 ## Rules before selecting a foundation
 
