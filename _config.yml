@@ -1,0 +1,20 @@
+title: LLM Wiki - Open Source Projects
+description: Find reusable public code and Agent Skills before building from scratch.
+theme: jekyll-theme-primer
+plugins:
+  - jekyll-relative-links
+  - jekyll-optional-front-matter
+  - jekyll-readme-index
+relative_links:
+  enabled: true
+  collections: false
+exclude:
+  - secrets
+  - backups
+  - .env
+  - .env.*
+  - '*.bak'
+  - '*.backup'
+  - '*.sql'
+  - '*.sqlite'
+  - '*.sqlite3'

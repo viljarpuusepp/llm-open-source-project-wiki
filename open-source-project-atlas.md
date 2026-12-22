@@ -142,6 +142,7 @@ Obsidian is free to use and stores notes locally, but its application code is pr
 | --- | --- | --- |
 | [Metabase](projects/metabase.md) | Business intelligence and dashboards | [GitHub](https://github.com/metabase/metabase) |
 | [Quarto](projects/quarto.md) | Reproducible reports and presentations that render narrative, analysis code, and charts together | [GitHub](https://github.com/quarto-dev/quarto-cli) |
+| [Vega-Altair](projects/vega-altair.md) | Declarative Python charts with interactive selections and filters; reusable in notebooks and web reports | [GitHub](https://github.com/vega/altair) |
 | [Apache Superset](projects/apache-superset.md) | Exploratory analytics and dashboards | [GitHub](https://github.com/apache/superset) |
 | [Grafana](projects/grafana.md) | Metrics, operational dashboards, and alerting | [GitHub](https://github.com/grafana/grafana) |
 | [Dify](projects/dify.md) | AI application and workflow platform | [GitHub](https://github.com/langgenius/dify) |
@@ -171,6 +172,10 @@ Obsidian is free to use and stores notes locally, but its application code is pr
 | [NVIDIA Agent Skills](projects/nvidia-agent-skills.md) | Verified skills for CUDA, RAG, optimization, simulation, and NVIDIA platform workflows | [GitHub](https://github.com/NVIDIA/skills) |
 | [BMad Method](projects/bmad-method.md) | Business-analysis and product workflows for discovery, briefs, and requirements | [GitHub](https://github.com/bmad-code-org/BMAD-METHOD) |
 | [GitHub Spec Kit](projects/spec-kit.md) | Feature specifications, acceptance criteria, implementation plans, and tasks | [GitHub](https://github.com/github/spec-kit) |
+| [Impeccable](projects/impeccable.md) | Design direction, frontend critique, accessibility audits and detection of generic AI-generated UI patterns | [GitHub](https://github.com/pbakaus/impeccable) |
+| [avoid-ai-design](projects/avoid-ai-design.md) | Lightweight review and refinement of AI-generated web interfaces | [GitHub](https://github.com/funboy322/avoid-ai-design) |
+
+**Design quality:** Start with a product-specific design brief and the existing design system. Use Impeccable for design direction and critique, or avoid-ai-design in detect mode for a read-only review. Inspect desktop and mobile renders and preserve accessibility, functionality, and brand consistency. Avoid blanket bans on otherwise appropriate design elements.
 
 **Business analysis:** Use BMad's analyst workflow for stakeholder discovery, problem framing, and requirements. For invoice intake or property-inspection workflows, capture the current process, exceptions, and who approves each step before writing the spec. Use Spec Kit for the implementation handoff. [IIBA's BABOK® Guide](https://www.iiba.org/career-resources/a-business-analysis-professionals-foundation-for-success/babok/) is a copyrighted reference, not an open-source skill. Link to it or consult an authorized copy; do not bundle its text or diagrams with a skill.
 
@@ -220,6 +225,10 @@ Obsidian is free to use and stores notes locally, but its application code is pr
 - Prefer configuration, APIs, extensions, or modules over a deep source-code fork.
 - Confirm the data model supports client separation, permissions, export, backups, and future integrations.
 - Treat projects with source-available or open-core licensing separately from fully permissive open source.
+
+## Study resources
+
+See [study resources and public Agent Skills](study-resources.md) for worked examples, practice exercises, and companion skills. These resources are separate from the software catalog.
 
 ## Keep this atlas useful
 
