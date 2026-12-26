@@ -8,6 +8,12 @@ Start with the exercise, then use an Agent Skill to review your reasoning or hel
 | Machine learning evaluation | Work through the resampling lab in [An Introduction to Statistical Learning](https://www.statlearning.com/). Compare a single train/test split with k-fold cross-validation. Free to download; reuse terms not verified here. | [scikit-learn](https://github.com/K-Dense-AI/scientific-agent-skills/blob/main/skills/scikit-learn/SKILL.md) lists BSD-3-Clause, Python 3.11+, and scikit-learn 1.7+. Use it to review preprocessing and validation for leakage. |
 | Data visualization | Start with marks and visual encoding in [UW's visualization notebook curriculum](https://github.com/uwdata/visualization-curriculum) (BSD-3-Clause). Chart the same data two ways and explain which better answers your question. | For a separate Matplotlib implementation, see the [Matplotlib skill](https://github.com/K-Dense-AI/scientific-agent-skills/blob/main/skills/matplotlib/SKILL.md). It targets Python 3.11+ and Matplotlib 3.11.2; check its linked license and example dependencies. It is not an Altair skill. |
 
+### Find and cite data for a visualization project
+
+Use [Our World in Data](https://ourworldindata.org/) to find a public dataset. For practice, compare electricity generation by source in two countries. First check whether the indicator reports a share or an absolute amount, then find the years both countries have in common. Recreate the comparison in [Vega-Altair](projects/vega-altair.md) and cite the original producer and any processing by OWID. Check the dataset's reuse terms separately from the chart's.
+
+The [OWID Agent Skill](projects/owid-skills.md) can help retrieve the chart's CSV and metadata without an API key. Verify the units, coverage, and citations against the original chart before using the result.
+
 ### Interactive visualization
 
 Use the [SciPy 2024 Vega-Altair tutorial](https://github.com/vega/SciPy2024-Altair-Tutorial), licensed BSD-3-Clause, for notebooks and exercises on encodings, interactivity, and exporting charts. Practice Part 3: build a scatter plot linked to a second chart so that selecting a subset changes the comparison. Explain the difference between filtering records and highlighting them. The exercises use Python and `altair[all]`; check compatibility with your installed version. See [Vega-Altair](projects/vega-altair.md) for software trade-offs.
@@ -25,6 +31,30 @@ The public [Quarto Authoring skill](https://github.com/posit-dev/skills/blob/mai
 Read [Fundamentals of Data Visualization, chapter 4](https://clauswilke.com/dataviz/color-basics.html) for choosing categorical, sequential, and diverging color scales. The [author's manuscript](https://clauswilke.com/dataviz/) is free to read under CC BY-NC-ND 4.0, not an unrestricted open-content license.
 
 Try a chart audit: replace an arbitrary rainbow palette with one appropriate to the data, distinguish categories using a second visual cue, and check legibility in grayscale. Use the public [Scientific Visualization skill](https://github.com/K-Dense-AI/scientific-agent-skills/blob/main/skills/scientific-visualization/SKILL.md) (MIT; Python 3.11+, uv for pinned examples) to review color, contrast, uncertainty, and export quality. Review its bundled scripts and shell/file permissions before use; a grayscale check alone does not establish accessibility.
+
+### Chart interpretation and critique
+
+Try the [Mini-VLAT](https://washuvis.github.io/minivlat/) from Washington University in St. Louis, a short research-based chart-reading assessment. Use its downloadable PDF for independent practice across twelve chart types, then explain which visual encodings you used to reach each answer. It is freely accessible; a reuse license for the test material was not confirmed. The PDF avoids submitting answers to the online test.
+
+For project review, read Module 2 and the [data visualization checklist](https://pressbooks.library.torontomu.ca/criticaldataliteracy/chapter/data-visualization-checklist/) in *[Critical Data Literacy](https://pressbooks.library.torontomu.ca/criticaldataliteracy/)* (CC BY 4.0, except where noted). Compare a chart with its source data, identify any misleading scales or comparisons, and write a short account of the evidence and its limits.
+
+Use the public [Charts and Graphs Accessibility skill](https://github.com/mgifford/accessibility-skills/blob/main/skills/charts-graphs/SKILL.md) (AGPL-3.0 repository) for a separate review of whether the chart's information is available without relying on color, hover, or a mouse. The guidance is Markdown; a fuller test needs a browser and, where possible, assistive technology. See [A11y Skills Collection](projects/accessibility-skills.md) for tool and permission considerations. Ask for review findings before allowing edits; accessibility and statistical accuracy need independent checks.
+
+### Visualizing uncertainty
+
+Read [Wilke's chapter on visualizing uncertainty](https://clauswilke.com/dataviz/visualizing-uncertainty.html) (free to read; [CC BY-NC-ND 4.0](https://github.com/clauswilke/dataviz#fundamentals-of-data-visualization)) and try the runnable examples in [Seaborn's error-bar tutorial](https://seaborn.pydata.org/tutorial/error_bars.html) (free to read; check reuse terms before republishing tutorial material).
+
+Practice with one simulated dataset: plot the raw points and the group means, then make two versions with the same axes. In one, show one standard deviation on either side of each mean; in the other, show a 95% bootstrap confidence interval around each mean. Label the interval type and sample size in each caption. Repeat with a larger independent sample from the same distribution and explain why the confidence interval tends to narrow while the spread of observations need not.
+
+Ask the [Scientific Visualization skill](https://github.com/K-Dense-AI/scientific-agent-skills/blob/main/skills/scientific-visualization/SKILL.md) (MIT) for a read-only check of the captions and the unit of resampling. Its pinned examples use Python 3.11+ and uv; inspect bundled scripts and scope shell and file permissions if you choose to run them. A row-wise bootstrap is not appropriate when repeated rows from the same subject are treated as independent.
+
+### Mapping counts and rates
+
+Start with the University of Washington's [Cartographic Visualization notebook, §7.5](https://idl.uw.edu/visualization-curriculum/altair_cartographic.html#choropleth-maps). It is free to read and runnable with Altair; the [curriculum repository](https://github.com/uwdata/visualization-curriculum) is BSD-3-Clause. Check the terms of any external boundary or indicator data separately.
+
+Practice with one public dataset: show regional totals with proportional symbols and shade the same regions by a rate using a denominator that matches the question, such as population for a per-person comparison. Use the same time period and boundary definitions, distinguish missing data from zero, and explain which view answers “where are the most cases?” versus “where is the rate highest?” Add a small table so readers can compare values without relying on map colors.
+
+If preparing boundaries or joining regional data in Python, use the public [GeoPandas skill](https://github.com/K-Dense-AI/scientific-agent-skills/blob/main/skills/geopandas/SKILL.md) (MIT) to check unmatched regions, duplicate keys, and how the rate is labeled. Its tested stack uses Python 3.12+, uv, and GeoPandas. Review bundled scripts and scope shell and file access before running them; interactive exports can include source attributes and may contact tile or CDN providers. GeoPandas is not required for the Altair notebook itself.
 
 ### Exploratory data analysis before charting
 

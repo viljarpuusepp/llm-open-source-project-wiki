@@ -174,6 +174,8 @@ Obsidian is free to use and stores notes locally, but its application code is pr
 | [GitHub Spec Kit](projects/spec-kit.md) | Feature specifications, acceptance criteria, implementation plans, and tasks | [GitHub](https://github.com/github/spec-kit) |
 | [Impeccable](projects/impeccable.md) | Design direction, frontend critique, accessibility audits and detection of generic AI-generated UI patterns | [GitHub](https://github.com/pbakaus/impeccable) |
 | [avoid-ai-design](projects/avoid-ai-design.md) | Lightweight review and refinement of AI-generated web interfaces | [GitHub](https://github.com/funboy322/avoid-ai-design) |
+| [A11y Skills Collection](projects/accessibility-skills.md) | Review and improve accessibility of forms, charts, navigation, keyboard interaction, and other web components | [GitHub](https://github.com/mgifford/accessibility-skills) |
+| [Our World in Data skill](projects/owid-skills.md) | Find published charts and articles, fetch underlying datasets and metadata, and cite the original data producers | [GitHub](https://github.com/owid/skills) |
 
 **Design quality:** Start with a product-specific design brief and the existing design system. Use Impeccable for design direction and critique, or avoid-ai-design in detect mode for a read-only review. Inspect desktop and mobile renders and preserve accessibility, functionality, and brand consistency. Avoid blanket bans on otherwise appropriate design elements.
 

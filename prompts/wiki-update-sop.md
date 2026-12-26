@@ -24,10 +24,17 @@ Process:
 7. Preserve user notes, prior decisions, and unrelated changes.
 8. Run a link/format and Git diff check. Report changed files, key findings,
    uncertainties, and recommended next action.
+9. Publish every verified public wiki update, including scheduled updates.
+   Review the exact files and staged diff for secrets, private context, and
+   unrelated changes. Commit only the reviewed wiki files, push them to the
+   repository's publishing branch using a non-force push, and verify the
+   GitHub Pages deployment. Do not make an empty commit when nothing changed.
+   If publication is blocked, report the blocker and what remains unpublished.
 
 For security-sensitive recommendations, include backups, access control,
 licensing, maintenance activity, data ownership, and rollback considerations.
-Do not deploy, buy, publish, or expose a service publicly unless explicitly asked.
+This standing authorization covers public wiki content in this repository only.
+Do not deploy, buy, publish, or expose other services without explicit approval.
 ```
 
 ## Maintenance cadence
