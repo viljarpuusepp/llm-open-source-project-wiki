@@ -176,6 +176,7 @@ Obsidian is free to use and stores notes locally, but its application code is pr
 | [avoid-ai-design](projects/avoid-ai-design.md) | Lightweight review and refinement of AI-generated web interfaces | [GitHub](https://github.com/funboy322/avoid-ai-design) |
 | [A11y Skills Collection](projects/accessibility-skills.md) | Review and improve accessibility of forms, charts, navigation, keyboard interaction, and other web components | [GitHub](https://github.com/mgifford/accessibility-skills) |
 | [Our World in Data skill](projects/owid-skills.md) | Find published charts and articles, fetch underlying datasets and metadata, and cite the original data producers | [GitHub](https://github.com/owid/skills) |
+| [Microsoft SkillOpt](projects/skillopt.md) | Improve an existing Agent Skill against scored examples and validate candidate Markdown edits without retraining the model | [GitHub](https://github.com/microsoft/SkillOpt) |
 
 **Design quality:** Start with a product-specific design brief and the existing design system. Use Impeccable for design direction and critique, or avoid-ai-design in detect mode for a read-only review. Inspect desktop and mobile renders and preserve accessibility, functionality, and brand consistency. Avoid blanket bans on otherwise appropriate design elements.
 
