@@ -56,6 +56,14 @@ Practice with one public dataset: show regional totals with proportional symbols
 
 If preparing boundaries or joining regional data in Python, use the public [GeoPandas skill](https://github.com/K-Dense-AI/scientific-agent-skills/blob/main/skills/geopandas/SKILL.md) (MIT) to check unmatched regions, duplicate keys, and how the rate is labeled. Its tested stack uses Python 3.12+, uv, and GeoPandas. Review bundled scripts and scope shell and file access before running them; interactive exports can include source attributes and may contact tile or CDN providers. GeoPandas is not required for the Altair notebook itself.
 
+### Trends and seasonality in time series
+
+Read [Time series graphics](https://otexts.com/fpp3/graphics.html) and try the [chapter exercises](https://otexts.com/fpp3/graphics-exercises.html) from *Forecasting: Principles and Practice*. The book is free to read and its examples use R; check reuse terms before republishing the text, figures, or datasets.
+
+Plot a monthly series from the exercises twice: first in date order, then by month of the year with a separate line for each year. Explain what repeats, what changes over time, and which observation looks unusual. Mark missing months explicitly rather than treating them as zero. If you go on to forecast, test on later observations, not a random split.
+
+For a Python follow-up, the public [Statsmodels skill](https://github.com/K-Dense-AI/scientific-agent-skills/blob/main/skills/statsmodels/SKILL.md) lists BSD-3-Clause and links to examples for seasonal decomposition. Ask it to review the assumed period and the time-ordered split, not to choose a model solely from a chart. The skill documents a Python 3.10+ and statsmodels setup, with Python 3.12+ for its tested dependency stack. Review any example code, shell and file access, and package downloads before execution; no agent skill is required for the reading exercise.
+
 ### Exploratory data analysis before charting
 
 The free-to-read [NIST Handbook of Statistical Methods](https://www.itl.nist.gov/div898/handbook/ppc/section4/ppc42.htm) explains how to examine relationships with plots before fitting models. Practice profiling a public dataset: check missing values and ranges, plot a distribution, and compare two variables across relevant groups. Write down what the pictures suggest and what they do not prove. Verify the reuse terms before republishing handbook material.
