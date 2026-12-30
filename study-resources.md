@@ -64,6 +64,14 @@ Plot a monthly series from the exercises twice: first in date order, then by mon
 
 For a Python follow-up, the public [Statsmodels skill](https://github.com/K-Dense-AI/scientific-agent-skills/blob/main/skills/statsmodels/SKILL.md) lists BSD-3-Clause and links to examples for seasonal decomposition. Ask it to review the assumed period and the time-ordered split, not to choose a model solely from a chart. The skill documents a Python 3.10+ and statsmodels setup, with Python 3.12+ for its tested dependency stack. Review any example code, shell and file access, and package downloads before execution; no agent skill is required for the reading exercise.
 
+### Testing forecasts without looking ahead
+
+Run scikit-learn's [bike-demand forecasting notebook](https://scikit-learn.org/stable/auto_examples/applications/plot_time_series_lagged_features.html) locally to compare a shuffled split with a chronological split. The [example code](https://github.com/scikit-learn/scikit-learn/blob/main/examples/applications/plot_time_series_lagged_features.py) is BSD-3-Clause; check the OpenML dataset's terms separately. The example uses Python, scikit-learn, and Polars and downloads public data.
+
+Keep the model and error metric fixed, then compare the reported errors. For one prediction, write down the forecast time and the latest observation available at that moment. Check that lagged and rolling features use only those observations, and fit any learned preprocessing on the training fold. Save the last period for a final test rather than tuning on it.
+
+Use the public [scikit-learn Agent Skill](https://github.com/K-Dense-AI/scientific-agent-skills/blob/main/skills/scikit-learn/SKILL.md) (BSD-3-Clause; Python 3.11+ and scikit-learn 1.7+ per its requirements) to review fold boundaries and preprocessing. Start with a read-only review of the split and feature code. Inspect any suggested commands and limit file and network access to the exercise inputs; the notebook does not require the skill.
+
 ### Exploratory data analysis before charting
 
 The free-to-read [NIST Handbook of Statistical Methods](https://www.itl.nist.gov/div898/handbook/ppc/section4/ppc42.htm) explains how to examine relationships with plots before fitting models. Practice profiling a public dataset: check missing values and ranges, plot a distribution, and compare two variables across relevant groups. Write down what the pictures suggest and what they do not prove. Verify the reuse terms before republishing handbook material.
