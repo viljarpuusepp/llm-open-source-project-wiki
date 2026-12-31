@@ -72,6 +72,14 @@ Keep the model and error metric fixed, then compare the reported errors. For one
 
 Use the public [scikit-learn Agent Skill](https://github.com/K-Dense-AI/scientific-agent-skills/blob/main/skills/scikit-learn/SKILL.md) (BSD-3-Clause; Python 3.11+ and scikit-learn 1.7+ per its requirements) to review fold boundaries and preprocessing. Start with a read-only review of the split and feature code. Inspect any suggested commands and limit file and network access to the exercise inputs; the notebook does not require the skill.
 
+### Evaluating classifiers when positives are rare
+
+Start with 100 examples, five of them positive. An always-negative classifier is 95% accurate but finds none of the positives. Then suppose a model flags eight examples and four are positive: calculate its precision and recall by hand before checking them in Python.
+
+Run the downloadable [scikit-learn precision–recall notebook](https://scikit-learn.org/stable/auto_examples/model_selection/plot_precision_recall.html) (free to read; [example code is BSD-3-Clause](https://github.com/scikit-learn/scikit-learn/blob/main/examples/model_selection/plot_precision_recall.py)). Mark two thresholds on a precision–recall curve and compare the false positives and missed positives. Pick a threshold on validation data using a stated cost or review capacity, then report performance on a separate test set. Check the original terms before redistributing any example data.
+
+For a read-only review of the positive label, thresholds, and validation split, see the public [scikit-learn Agent Skill](https://github.com/K-Dense-AI/scientific-agent-skills/blob/main/skills/scikit-learn/SKILL.md) (BSD-3-Clause; Python 3.11+ and scikit-learn 1.9.1 for its examples). The skill includes executable examples; review their file and shell access and dependency downloads before running them. No skill is required for the notebook.
+
 ### Exploratory data analysis before charting
 
 The free-to-read [NIST Handbook of Statistical Methods](https://www.itl.nist.gov/div898/handbook/ppc/section4/ppc42.htm) explains how to examine relationships with plots before fitting models. Practice profiling a public dataset: check missing values and ranges, plot a distribution, and compare two variables across relevant groups. Write down what the pictures suggest and what they do not prove. Verify the reuse terms before republishing handbook material.
