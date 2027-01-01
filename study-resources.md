@@ -80,6 +80,14 @@ Run the downloadable [scikit-learn precision–recall notebook](https://scikit-l
 
 For a read-only review of the positive label, thresholds, and validation split, see the public [scikit-learn Agent Skill](https://github.com/K-Dense-AI/scientific-agent-skills/blob/main/skills/scikit-learn/SKILL.md) (BSD-3-Clause; Python 3.11+ and scikit-learn 1.9.1 for its examples). The skill includes executable examples; review their file and shell access and dependency downloads before running them. No skill is required for the notebook.
 
+### Checking whether predicted probabilities are reliable
+
+Use scikit-learn's [classifier calibration notebook](https://scikit-learn.org/stable/auto_examples/calibration/plot_compare_calibration.html), a free-to-read example with synthetic data and [BSD-3-Clause code](https://github.com/scikit-learn/scikit-learn/blob/main/examples/calibration/plot_compare_calibration.py). It runs with Python, scikit-learn, and Matplotlib.
+
+Start with a hand check: if a model predicts an 80% chance for 50 similar cases and only 30 are positive, the observed frequency is 60%. In the notebook, compare two models' reliability diagrams and the number of predictions in each bin. Identify a range where a model is overconfident and explain why a sparsely populated bin offers weak evidence. Unlike precision and recall at a decision threshold, this checks whether the probabilities themselves are meaningful.
+
+Use the public [scikit-learn Agent Skill](https://github.com/K-Dense-AI/scientific-agent-skills/blob/main/skills/scikit-learn/SKILL.md) (BSD-3-Clause; Python 3.11+ and scikit-learn 1.9.1 for its examples) to review whether calibration and evaluation use separate data. Start with a read-only review; inspect bundled scripts, dependencies, and shell and file permissions before running anything. The notebook does not require the skill.
+
 ### Exploratory data analysis before charting
 
 The free-to-read [NIST Handbook of Statistical Methods](https://www.itl.nist.gov/div898/handbook/ppc/section4/ppc42.htm) explains how to examine relationships with plots before fitting models. Practice profiling a public dataset: check missing values and ranges, plot a distribution, and compare two variables across relevant groups. Write down what the pictures suggest and what they do not prove. Verify the reuse terms before republishing handbook material.
