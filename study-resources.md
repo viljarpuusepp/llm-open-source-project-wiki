@@ -2,6 +2,8 @@
 
 Start with the exercise, then use an Agent Skill to review your reasoning or help reproduce the result. A public skill is not necessarily openly licensed. Review its scripts, dependencies, and permissions before running it.
 
+If your chart is already built, start with [presenting and defending a visualization](#presenting-and-defending-a-visualization). Use the other exercises to practice a specific technique or check a claim.
+
 | Topic | What to practice | Public Agent Skill |
 | --- | --- | --- |
 | Statistical inference | Use [OpenIntro Statistics, §§7.2–7.3](https://openintro.org/book/os/) to compare paired and independent samples. Explain which test fits before calculating. Free to read; reuse terms not verified here. | [Statistical Analysis](https://github.com/K-Dense-AI/scientific-agent-skills/blob/main/skills/statistical-analysis/SKILL.md) lists MIT and Python 3.12+. Use it to review test choice and assumptions. |
@@ -39,6 +41,14 @@ Try the [Mini-VLAT](https://washuvis.github.io/minivlat/) from Washington Univer
 For project review, read Module 2 and the [data visualization checklist](https://pressbooks.library.torontomu.ca/criticaldataliteracy/chapter/data-visualization-checklist/) in *[Critical Data Literacy](https://pressbooks.library.torontomu.ca/criticaldataliteracy/)* (CC BY 4.0, except where noted). Compare a chart with its source data, identify any misleading scales or comparisons, and write a short account of the evidence and its limits.
 
 Use the public [Charts and Graphs Accessibility skill](https://github.com/mgifford/accessibility-skills/blob/main/skills/charts-graphs/SKILL.md) (AGPL-3.0 repository) for a separate review of whether the chart's information is available without relying on color, hover, or a mouse. The guidance is Markdown; a fuller test needs a browser and, where possible, assistive technology. See [A11y Skills Collection](projects/accessibility-skills.md) for tool and permission considerations. Ask for review findings before allowing edits; accessibility and statistical accuracy need independent checks.
+
+### Presenting and defending a visualization
+
+Use the [MIT EECS Communication Lab's slide presentation guide](https://mitcommlab.mit.edu/eecs/commkit/slideshow/) for figure design and Q&A practice. It's free to read and licensed CC BY-NC 4.0 unless otherwise noted.
+
+Rehearse with one chart you already have. State the question and takeaway in one sentence, then explain how to read the chart and point to the evidence that supports the takeaway. Name one limitation. Time yourself against your allotted slot and cut background before cutting the evidence or caveat. Ask a listener to restate the takeaway and quiz you: Why this chart type? Why this scale or denominator? What would change your conclusion?
+
+The public [Scientific Slides Agent Skill](https://github.com/K-Dense-AI/scientific-agent-skills/blob/main/skills/scientific-slides/SKILL.md) (MIT) can serve as a read-only checklist for slide purpose, timing, and legibility; no setup is needed to read it. Its optional scripts require Python 3.12+ and format-specific tools such as LibreOffice for PowerPoint rendering or TeX for Beamer. Generation requires an OpenRouter API key and network access. Review scripts and permissions before use, and don't send private slides or data to an external provider without approval.
 
 ### Visualizing uncertainty
 
